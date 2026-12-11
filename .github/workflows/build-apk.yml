@@ -19,7 +19,7 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y unzip rsync
           mkdir extracted
-          unzip NutriTrack-Android-project.zip -d extracted
+          unzip NutriTrack-Android-project-fixed.zip -d extracted
           PROJECT_DIR=$(dirname "$(find extracted -name settings.gradle.kts -print -quit)")
           rsync -a "$PROJECT_DIR"/ ./
 
